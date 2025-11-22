@@ -1,0 +1,3 @@
+from .configuration_deepseek_v2 import DeepseekV2Config
+from .modeling_deepseekocr import DeepseekOCRForCausalLM
+from .modeling_deepseekv2 import DeepseekV2ForCausalLM
